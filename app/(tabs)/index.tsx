@@ -7,7 +7,7 @@ export default function Index() {
       style={styles.container}
     >
       <Text style={styles.content}>Hello  name is influence and this is my App .</Text>
-      <Link style={styles.link} href={"/about"}>visit home page</Link>
+    
     </View>
   );
 }
