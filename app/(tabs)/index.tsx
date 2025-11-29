@@ -6,7 +6,7 @@ export default function Index() {
     <View
       style={styles.container}
     >
-      <Text style={styles.content}>Hello  name is influence and this is my App .</Text>
+      <Text style={styles.content}>Hello name is influence and this is my App .</Text>
     
     </View>
   );
